@@ -78,3 +78,12 @@ O código do Combinado (HTML, CSS e JavaScript) foi escrito pela equipe, e o log
 - **Bricolage Grotesque**, fonte dos títulos, © The Bricolage Grotesque Project Authors, licença SIL Open Font License 1.1 (https://github.com/ateliertriay/bricolage). Os arquivos estão em `fonts/`, com a licença em `fonts/LICENSE-Bricolage-Grotesque.txt`.
 - **Instrument Sans**, fonte do texto, © The Instrument Sans Project Authors, licença SIL Open Font License 1.1 (https://github.com/Instrument/instrument-sans). Os arquivos estão em `fonts/`, com a licença em `fonts/LICENSE-Instrument-Sans.txt`.
 - **Playwright** (https://playwright.dev), usado só para rodar os testes automatizados da pasta `testes/`, não faz parte do site.
+
+## Links da entrega
+
+- Aplicativo: https://miguelmalheirok-byte.github.io/combinado/
+- Repositório: https://github.com/miguelmalheirok-byte/combinado
+- Evidências: https://github.com/miguelmalheirok-byte/combinado/tree/main/Evidencia
+- Issues: https://github.com/miguelmalheirok-byte/combinado/issues
+- Vídeo de demonstração: https://youtu.be/RrFUVOpn7YU
+- Way HUB (Canvas e Kanban): https://way.animahub.com.br/squads/uchub_9304
